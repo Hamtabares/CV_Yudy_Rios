@@ -1,5 +1,5 @@
 /* =========================================================
-   CV PORTFOLIO — Yudy Rios Sierra
+   CV PORTFOLIO — Yudi Rios Sierra
    JavaScript Vanilla
    ========================================================= */
 (() => {
